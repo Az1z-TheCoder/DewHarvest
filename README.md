@@ -79,7 +79,7 @@ Earlier work, disclosed: I have a background in thermodynamics from an independe
 
 ## Use of AI tools
 
-I used Claude (Anthropic) as a coding assistant. I chose the problem and the chemistry-first direction and decided what the tool should and should not claim. Claude wrote the code and ran numerical checks on the functions under my direction. I have read the code and can explain each function.
+I used Claude (Anthropic) as a coding assistant. I chose the problem and the chemistry-first direction and decided what the tool should and should not claim. AI helped me write the code and ran numerical checks on the functions under my direction. I have read the code and can explain each function.
 
 ## Next steps
 
